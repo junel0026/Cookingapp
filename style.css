@@ -1,0 +1,91 @@
+body{
+font-family: Arial;
+margin:0;
+background:#fafafa;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#8b0000;
+color:white;
+padding:15px 40px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+background:#f5d7d7;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+.recipes{
+padding:50px;
+text-align:center;
+}
+
+.recipe-card{
+display:inline-block;
+width:300px;
+margin:20px; 
+background:white;
+border-radius:10px; 
+box-shadow:0 4px 8px rgba(0,0,0,0.1);padding:20px;
+transition:transform 0.3s;
+}
+
+.tea {
+width: 100%;
+height:200px;
+object-fit:cover;
+}
+
+.shan {
+width: 100%;
+height:200px;
+object-fit:cover;
+}
+
+.recipe-card img{
+width:100%;
+border-radius:10px;
+}
+
+.recipe-card button{
+margin-top:10px;
+padding:10px 15px;
+background:#8b0000;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.recipe-card button:hover{
+background:#b30000;
+}
+
+.about{
+padding:60px;
+background:#fff3f3;
+text-align:center;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
